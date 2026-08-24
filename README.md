@@ -12,6 +12,7 @@
 - Windows
 - macOS
 - Linux
+- Label Studio V1.23.0
 
 这套补丁的目标是：
 
